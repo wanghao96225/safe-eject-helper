@@ -1,0 +1,7 @@
+# handle 工具由程序首次运行时自动下载，无需提交二进制文件
+tools/*.exe
+tools/Eula.txt
+
+# Python 缓存
+__pycache__/
+*.pyc
